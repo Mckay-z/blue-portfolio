@@ -1,6 +1,7 @@
 import { site } from './data/site'
 import { Router, useRouter } from './router'
 import Header from './components/Header'
+import ScrollToTop from './components/ScrollToTop'
 import Home from './pages/Home'
 import Projects from './pages/Projects'
 import ProjectDetail, { NotFound } from './pages/ProjectDetail'
@@ -29,6 +30,7 @@ export default function App() {
           &copy; {new Date().getFullYear()} {site.name}
         </div>
       </footer>
+      <ScrollToTop />
     </Router>
   )
 }

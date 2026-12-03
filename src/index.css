@@ -13,6 +13,7 @@
   --on-accent: #04212a;
   --pill: #0b0b0b;
   --on-pill: #ffffff;
+  --white-logo: brightness(0); /* white-only logos turn black on a light page */
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -27,6 +28,7 @@
     --on-accent: #04212a;
     --pill: #f4f4f2;
     --on-pill: #0b0b0b;
+    --white-logo: none;
   }
 }
 :root[data-theme="dark"] {
@@ -41,6 +43,7 @@
   --on-accent: #04212a;
   --pill: #f4f4f2;
   --on-pill: #0b0b0b;
+  --white-logo: none;
 }
 
 @theme {
@@ -103,3 +106,14 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: .9
 dialog::backdrop { background: rgb(0 0 0 / .6); }
 dialog { color: var(--text); }
 body:has(dialog[open]) { overflow: hidden; }
+
+/* Brands slider: scrolls sideways on its own, pauses on hover, still for reduced motion */
+.brands-track { display: flex; width: max-content; animation: brands-slide 40s linear infinite; }
+.brands-marquee:hover .brands-track { animation-play-state: paused; }
+@keyframes brands-slide { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .brands-marquee { overflow-x: auto; }
+  .brands-track { animation: none; }
+}
+
+.white-logo { filter: var(--white-logo); }

@@ -1,6 +1,7 @@
 import { useTitle } from '../router'
 import Hero from '../components/Hero'
 import HomeProjects from '../components/HomeProjects'
+import Brands from '../components/Brands'
 import About from '../components/About'
 import Contact from '../components/Contact'
 
@@ -10,6 +11,7 @@ export default function Home() {
     <>
       <Hero />
       <HomeProjects />
+      <Brands />
       <About />
       <Contact />
     </>
