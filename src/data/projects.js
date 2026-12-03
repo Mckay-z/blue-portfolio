@@ -70,8 +70,7 @@ export const projects = [
     description: 'Official website for Bechem United FC, built at Silver Rock Technology.',
     role: 'Designed and built the website at Silver Rock Technology.',
     tools: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Sanity CMS', 'Framer Motion'],
-    // TODO: this is a Vercel preview link and asks visitors to log in. Swap it for the public address when the site has one.
-    link: 'https://bufc-website-16z6-cgjmn8i70-mckayzs-projects.vercel.app/',
+    link: 'https://bufc-website-m1a3.vercel.app/',
     folder: 'bechem-united',
     images: ['screenshot-75.png', 'screenshot-76.png', 'screenshot-77.png', 'screenshot-78.png'],
   },
